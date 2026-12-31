@@ -4,9 +4,9 @@
 
 ## 下载安装
 
-- **Windows 10 / 11（64 位）安装包**：[**下载 JedPdfLite-Setup-1.2.0-win-x64.exe（20.02 MB）**](https://github.com/jedliuai/jed-pdf-lite/releases/latest/download/JedPdfLite-Setup-1.2.0-win-x64.exe)
+- **Windows 10 / 11（64 位）安装包**：[**下载 JedPdfLite-Setup-1.2.1-win-x64.exe（20.03 MB）**](https://github.com/jedliuai/jed-pdf-lite/releases/latest/download/JedPdfLite-Setup-1.2.1-win-x64.exe)
 - **安装说明**：当前用户免管理员权限安装；仅加入文件右键「打开方式」菜单，**不会**篡改系统原有默认 PDF 阅读器；支持在 Windows「设置 → 已安装的应用」中一键干净卸载。
-- **SHA-256**：`3a482f57ec979d02c2b9c75a00614f8485a1297bac3b477aac7d319db1b9117d`
+- **SHA-256**：`8956e99c5c39b938a98c50526b805a62856c55989b17c8fb72882bff1e880e80`
 
 ---
 
@@ -68,6 +68,9 @@
 ---
 
 ## 版本更新记录
+
+### v1.2.1（2026-12-31）
+- **右侧滚动条体验升级（靠近自动放大高亮、移开恢复小巧）**：平时阅读时保持 `5px` 低调细胶囊不抢视线；当鼠标移动到右侧边缘附近时，平滑展开为 `34px` 白底高亮轨道与 `23px × 68px+` 品牌绿带握纹大胶囊滑块（拖拽过程中保持展开，鼠标移开后自动平滑收起，且展开收缩全过程页面零位移抖动）。
 
 ### v1.2.0（2026-12-31）
 - **新增标签页自由拖出、跨窗口合并与双 PDF 左右并排分屏**：
