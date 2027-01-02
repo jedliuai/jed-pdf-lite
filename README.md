@@ -11,7 +11,7 @@
 
 - **Windows 10 / 11（64 位）安装包**：[**下载 JedPdfLite-Setup-1.2.2-win-x64.exe（20.02 MB）**](https://github.com/jedliuai/jed-pdf-lite/releases/latest/download/JedPdfLite-Setup-1.2.2-win-x64.exe)
 - **安装体验**：免管理员权限直接装入当前用户目录；仅在 PDF 文件右键「打开方式」中增加入口，**绝不篡改系统原有的默认阅读器**；支持在 Windows「设置 → 已安装的应用」中一键无残留卸载。
-- **SHA-256**：`89a12f7b5ce672f44521b8d1ce0b4dcfa4c67c56a419615c4f01c2c1ce8e6f7a`
+- **SHA-256**：`4d391325fae2348f2abcc79bb4ca19cbeb108c0fca28152608537a3ff98a58d8`
 
 ---
 
