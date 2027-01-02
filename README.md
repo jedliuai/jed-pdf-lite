@@ -9,9 +9,9 @@
 
 ## 下载安装
 
-- **Windows 10 / 11（64 位）安装包**：[**下载 JedPdfLite-Setup-1.2.2-win-x64.exe（20.02 MB）**](https://github.com/jedliuai/jed-pdf-lite/releases/latest/download/JedPdfLite-Setup-1.2.2-win-x64.exe)
+- **Windows 10 / 11（64 位）安装包**：[**下载 JedPdfLite-Setup-1.2.3-win-x64.exe（20.12 MB）**](https://github.com/jedliuai/jed-pdf-lite/releases/latest/download/JedPdfLite-Setup-1.2.3-win-x64.exe)
 - **安装体验**：免管理员权限直接装入当前用户目录；仅在 PDF 文件右键「打开方式」中增加入口，**绝不篡改系统原有的默认阅读器**；支持在 Windows「设置 → 已安装的应用」中一键无残留卸载。
-- **SHA-256**：`4d391325fae2348f2abcc79bb4ca19cbeb108c0fca28152608537a3ff98a58d8`
+- **SHA-256**：`cdb23a25b34c4169f20a9e3fb9a4a75bdabb0f37ca529e44113e83666917d269`
 
 ---
 
@@ -126,6 +126,10 @@
    - **批注与透明贴图落盘管线**：中文 `FreeText` 批注通过 Skia 提取系统字形矢量路径直接构建标准 PDF `/AP`（Appearance Stream）外观字典，免嵌字体包即可跨平台一致渲染；透明贴图在「保留原页文字」模式下拆解为直通 RGB 流 + 独立 8-bit `/SMask` 软遮罩对象消除半透明黑边，在「彻底融为一体」模式下仅对含贴图页执行 300 DPI 原地栅格合成替换，保留其余所有页面的原始矢量对象流与书签树。
 
 ### 版本更新记录
+
+#### v1.2.3（2027-01-02）
+- 更换应用图标：小机器人扒着一张写着 PDF 的纸，主程序、窗口标题栏、弹窗和安装包同步更换，共 14 个尺寸。
+- 窗口左上角的小图标按屏幕缩放比例选用单独绘制的尺寸，不再由大图缩小，显示更清晰。
 
 #### v1.2.2（2027-01-02）
 - 更换全新「红标签」应用图标（同步覆盖主程序、多窗口标题栏、弹窗及安装包多尺寸高清图标）。
